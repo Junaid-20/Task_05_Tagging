@@ -1,0 +1,31 @@
+id,text,true_tag
+1,I was charged twice for my subscription this month. Please refund the duplicate payment immediately.,Billing
+2,My invoice shows the wrong amount. I should have been charged $9.99 but I see $19.99 on my statement.,Billing
+3,I cancelled my plan last month but I am still being billed. Please stop charging my card.,Billing
+4,The app keeps crashing every time I open the settings menu. It started after yesterday update.,Technical Issue
+5,I am getting a 500 internal server error when I try to export my data. The download button does not work.,Technical Issue
+6,The dashboard loads very slowly — over 2 minutes to show any charts. This started today.,Technical Issue
+7,I cannot log into my account. The page keeps refreshing after I enter my credentials.,Account Access
+8,My account has been locked after 3 failed login attempts. How do I unlock it?,Account Access
+9,I am getting a message that my account is suspended but I have not violated any terms.,Account Access
+10,I forgot my password and the reset email is not arriving in my inbox or spam folder.,Password Reset
+11,The password reset link I received has already expired before I could use it. Please send a new one.,Password Reset
+12,I need to change my password urgently. I think someone else has accessed my account.,Password Reset
+13,I purchased the premium plan by mistake and want a full refund. I only needed the basic plan.,Refund Request
+14,The product I received was damaged. I want to return it and get my money back.,Refund Request
+15,I have been waiting 3 weeks for my refund to appear on my credit card. When will it be processed?,Refund Request
+16,My order was supposed to arrive 5 days ago but the tracking still shows it is in transit.,Shipping & Delivery
+17,I received the wrong item. I ordered a blue jacket but received a red one in the wrong size.,Shipping & Delivery
+18,The courier says they attempted delivery but no one was home. How do I reschedule?,Shipping & Delivery
+19,The screen on my laptop developed a bright line across the middle after just two weeks of use.,Product Defect
+20,The battery on my new phone drains from 100 to 0 percent in under 3 hours. Manufacturing defect.,Product Defect
+21,The zipper on the bag I bought broke on the first use and the stitching is also coming apart.,Product Defect
+22,It would be great if you could add a dark mode to the app. Many users have been requesting this.,Feature Request
+23,Please consider adding the ability to export reports in Excel format in addition to PDF.,Feature Request
+24,I would love a mobile app for iOS. Right now I can only use the service on desktop.,Feature Request
+25,I cannot install the software on Windows 11. The installer gives an error and stops at 45 percent.,Installation Help
+26,I followed all the setup steps but the plugin is not showing up in my browser extensions list.,Installation Help
+27,How do I install your app on a Mac with Apple Silicon M1 or M2? The usual installer does not work.,Installation Help
+28,What are the differences between your basic and premium plans? I am trying to decide which to buy.,General Inquiry
+29,Do you offer student discounts? I am currently enrolled in university and the full price is high.,General Inquiry
+30,What are your customer support hours? I need to speak to someone but am not sure when to call.,General Inquiry
